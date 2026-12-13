@@ -12,7 +12,7 @@ Domino detection, consolidated alerts, and a live multi-timeframe data table.
 Open source under MPL-2.0.
 
 - [Get it on TradingView](https://www.tradingview.com/script/dnJOzGmk-TheStrat-Suite-Open-Source-Entries-Targets-and-Stop-Loss/)
-- [Source](https://github.com/natebking/345-strategies)
+- [Source](https://github.com/345-strategies/thestrat-suite)
 - [Setup guides and docs](https://thestratsuite.com)
 
 ## Pine libraries
@@ -32,10 +32,7 @@ label pool, and price-based label consolidation.
 
 ## Where the code lives
 
-[natebking/345-strategies](https://github.com/natebking/345-strategies) is the workshop.
-TheStrat Suite is the flagship indicator; the libraries and the other tools are siblings under
-the same roof. Whatever ships inside the one TheStrat Suite script is the Suite. Everything else
-has its own name.
+All open-source indicators, libraries, and research live under the [345-strategies](https://github.com/345-strategies) organization.
 
 ---
 
